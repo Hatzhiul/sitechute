@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Jogo do Chute</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <div class="banner">
+
+            <div class="linha">================================================</div>
+
+            <pre>
+ ██████╗██╗  ██╗██╗   ██╗████████╗███████╗
+██╔════╝██║  ██║██║   ██║╚══██╔══╝██╔════╝
+██║     ███████║██║   ██║   ██║   █████╗
+██║     ██╔══██║██║   ██║   ██║   ██╔══╝
+╚██████╗██║  ██║╚██████╔╝   ██║   ███████╗
+ ╚═════╝╚═╝  ╚═╝ ╚═════╝    ╚═╝   ╚══════╝
+            </pre>
+
+            <h2>>>> JOGO DO CHUTE <<<</h2>
+
+            <p>[ ??? ] &nbsp; ENCONTRE O NÚMERO &nbsp; [ ??? ]</p>
+
+            <div class="linha">================================================</div>
+
+        </div>
+
+        <div id="inicio">
+
+            <h3>Bem-vindo ao Jogo do Chute!</h3>
+
+            <p>
+                O computador vai escolher um número aleatório
+                entre 1 e 999.
+            </p>
+
+            <p>
+                Você terá que descobrir qual é esse número.
+            </p>
+
+            <button onclick="iniciarJogo()">JOGAR</button>
+
+        </div>
+
+        <div id="jogo" class="escondido">
+
+            <h3>Digite seu chute!</h3>
+
+            <p id="mensagem">
+                Tente adivinhar o número.
+            </p>
+
+            <input
+                type="number"
+                id="chute"
+                min="1"
+                max="999"
+                placeholder="Digite um número"
+            >
+
+            <button onclick="verificarChute()">CHUTAR</button>
+
+            <p id="tentativas">Tentativas: 0</p>
+
+        </div>
+
+        <div id="fim" class="escondido">
+
+            <h2>🎉 PARABÉNS! 🎉</h2>
+
+            <p id="resultado"></p>
+
+            <button onclick="novoJogo()">JOGAR NOVAMENTE</button>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
